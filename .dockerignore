@@ -1,0 +1,7 @@
+.git
+.venv
+__pycache__
+*.pem
+.env
+.pytest_cache
+deployed_metrics.json
